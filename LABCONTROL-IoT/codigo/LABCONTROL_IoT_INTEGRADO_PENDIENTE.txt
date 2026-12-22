@@ -1,0 +1,2 @@
+El programa integrado se preparará cuando estén verificadas las pruebas del servomotor y de los LEDs.
+No cargar este archivo: es una nota de planificación, no un sketch.
